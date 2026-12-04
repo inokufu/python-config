@@ -11,6 +11,9 @@
 [![Prek](https://img.shields.io/badge/prek-F54327?logo=prek)](https://prek.j178.dev/)
 [![Makefile](https://img.shields.io/badge/Makefile-427819?logo=gnu)](https://www.gnu.org/software/make/manual/make.html)
 [![MkDocs](https://img.shields.io/badge/MkDocs-526CFE?logo=markdown)](https://www.mkdocs.org/)
+[![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?logo=dependabot)](https://docs.github.com/code-security/dependabot)
+[![gitleaks](https://img.shields.io/badge/gitleaks-C0392B)](https://github.com/gitleaks/gitleaks)
+[![zizmor](https://img.shields.io/badge/zizmor-6E40C9)](https://docs.zizmor.sh/)
 
 ## Overview
 
@@ -86,17 +89,22 @@ timeout = settings.get_api_timeout()
 
 ## Development
 
+`make help` lists every command.
+
 ### Code Formatting and Linting
 
 This project uses ruff for formatting and linting:
 
 ```sh
-# Format code
-make format
-
-# Run linters
-make lint
+make format  # Ruff format + fix
+make lint    # Ruff lint
 ```
+
+### Git Hooks
+
+`make install` installs them in a git repository, but `git commit --no-verify` skips
+them. On GitHub, require the `Lint` and `Test Python` checks on `main`,
+and enable secret push protection.
 
 ### Running Tests
 
