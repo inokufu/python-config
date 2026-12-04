@@ -1,8 +1,9 @@
 # Changes here will be overwritten by Copier
-_commit: c02cff2
+_commit: c31e2d7
 _src_path: git@github.com:inokufu/python-project-template.git
 author_email: contact@inokufu.com
 author_name: Inokufu
+default_branch: main
 min_python_version: '3.13'
 package_name: configcore
 project_description: ConfigCore

@@ -5,6 +5,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.0] - 2026-12-04
+
+### Added
+
+- Dependabot updates for uv, GitHub Actions and pre-commit hooks
+- Secret scanning with gitleaks
+- 90% coverage floor on tests and on changed lines (`COV_MIN`)
+- Diff coverage check in CI
+
+### Changed
+
+- `pydantic-settings` dependency now accepts any 2.x version (`>=2.16.4,<3.0.0`)
+- Dependency bounds widened to major versions
+- GitHub Actions pinned to commit SHAs
+- `make install` now installs the git hooks
+- CI runs only on `main`, and lint and tests run in parallel
+- Upgrade dependencies
+
+### Removed
+
+- `make docs-deploy` target
+- Coverage report artifact upload in CI
+
 ## [0.4.0] - 2026-08-25
 
 ### Added
